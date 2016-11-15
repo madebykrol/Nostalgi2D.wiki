@@ -11,4 +11,4 @@ Nostalgi is influenced by unreal engine in it's engine concepts and it's heavily
 
 ***
 
-__ ? The editor is planed to change to a custom one designed for the needs of the game engine in the future.
+_? The editor is planed to change to a custom one designed for the needs of the game engine in the future._
