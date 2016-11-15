@@ -1,5 +1,5 @@
 # Table of content
-* [Engine Concepts](https://github.com/madebykrol/Nostalgi2D/wiki/Game-Concepts)
+* [Engine Concepts](https://github.com/madebykrol/Nostalgi2D/wiki/Engine-Concepts)
     * [GameMode](https://github.com/madebykrol/Nostalgi2D/wiki/GameMode)
     * [Controller](Controller)
     * [GameState](GameState)
