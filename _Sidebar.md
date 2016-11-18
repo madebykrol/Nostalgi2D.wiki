@@ -16,6 +16,7 @@
             * Impulse
             * Velocity
             * Apply Force
+    * [Triggers](Trigger Actors)
 * [Editor Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Editor-Guide)
     * [Tiled](Tiled)
         * [Level and Objects](Level and objects)
