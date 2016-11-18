@@ -1,1 +1,1 @@
-Trigger actors are used to cause events in your level. They are commonly used to cause an event in your game when a collision occurs.
+There are a few different kinds [triggers](Trigger Actors), in the level editor you can define triggers by drawing an object on the map.
