@@ -1,0 +1,1 @@
+Trigger actors are used to cause events in your level. They are commonly used to cause an event in your game when a collision occurs.
