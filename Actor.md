@@ -34,3 +34,5 @@ ICharacter playerCharacter = world.spawnActor(BasePlayerCharacter.class, state.g
 ## Ticking
 On each frame every actor in has a chance to update its state. This is done by letting the actor tick.
 An actor must explicit tell the engine that it is allowed to tick. This is so that the engine will not do unnecessary calls each frame.
+
+## Replication
