@@ -29,7 +29,7 @@ This is used by calling one of the spawnActor() methods on the IWorld implementa
 e.g.
 
 ```java
-ICharacter playerCharacter = world.spawnActor(BasePlayerCharacter.class, state.getPlayerName(), true, new Vector2(8, 53));
+ICharacter playerCharacter = (ICharacter)world.spawnActor(this.world.getGameMode().getDefaultCharacterClass(), state.getPlayerName(), true, new Vector2(8, 53));
 ```
 ## Ticking
 On each frame every actor in has a chance to update its state. This is done by letting the actor tick.
