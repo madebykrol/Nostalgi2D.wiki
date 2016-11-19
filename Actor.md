@@ -28,7 +28,7 @@ Actors are created by spawning them into the world.
 This is used by calling one of the spawnActor() methods on the IWorld implementation.
 e.g.
 
-```charp
+```java
 ICharacter playerCharacter = world.spawnActor(BasePlayerCharacter.class, state.getPlayerName(), true, new Vector2(8, 53));
 ```
 ## Ticking
