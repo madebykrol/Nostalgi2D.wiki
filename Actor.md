@@ -4,13 +4,23 @@ Actors can be spawned (created) and despawned in your level and they are what br
 Nostalgi2Ds rendering system is design around a concept of floors on each level.
 so each actor can be rendered on a different layer. Nostalgi2D supports 4 different layers of rendering (floors)
 
-## Types of actors
+## Examples of types of actors
 <ul>
 <li>
 <strong>Trigger Actor</strong>
-<p>Derp</p>
+<p>Used to trigger events in the world</p>
 </li>
-<li>Trigger Actor</li>
+<li>
+<strong>Character</strong>
+<p>Characters are Actors that can be possessed by a controller</p>
+</li>
+<li>
+<strong>PlayerStartActor</strong>
+<p>Used by the engine to figure out where a player would spawn when the level has started</p></li>
+<li>
+<strong>SoundActor</strong>
+<p>A spatial sound source</p>
+</li>
 </ul>
 
 ## Create an actor
