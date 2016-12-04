@@ -19,6 +19,7 @@
     * [Triggers](Trigger Actors)
     * [Actors](Actors)
     * [Characters](Characters)
+    * [Navigation system] (Navigation and pathfinding)
 * [Editor Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Editor-Guide)
     * [Tiled](Tiled)
         * [Level and Objects](Level and objects)
@@ -27,3 +28,4 @@
         * [Floors](Spritesheets)
         * [Walls](Walls)
         * [Triggers](Triggers)
+        * [NavMesh](Navmesh)
