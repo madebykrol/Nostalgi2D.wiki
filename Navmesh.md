@@ -23,4 +23,4 @@ By this rule you have to design your nav mesh in a way that all polygons are con
 For the Nostalgi Engine to recognize your nav mesh for your level, you must design it in a Object Layer called "NavMesh" in the editor.
 
 ## Whats next?
-see more about path finding [here](Navigation and pathfinding)
+See more about path finding [here](Navigation and pathfinding)
