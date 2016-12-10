@@ -21,6 +21,8 @@
             * Impulse
             * Velocity
             * Apply Force
+    * [Hud](HUD)
+        * [Hud Modules](Modules)
 * [Editor Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Editor-Guide)
     * [Tiled](Tiled)
         * [Level and Objects](Level and objects)
