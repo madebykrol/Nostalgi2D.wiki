@@ -10,6 +10,10 @@
     * [Getting started](https://github.com/madebykrol/Nostalgi2D/wiki/Getting-Started)
     * [Coding practices](Practices)
     * [Life cycle management](Life cycle management)
+    * [Triggers](Trigger Actors)
+    * [Actors](Actors)
+    * [Characters](Characters)
+    * [Navigation system] (Navigation and pathfinding)
     * [Physics](Physics)
         * [Bounding volumes](Bounding volumes)
         * [Collisions](Collisions)
@@ -17,10 +21,6 @@
             * Impulse
             * Velocity
             * Apply Force
-    * [Triggers](Trigger Actors)
-    * [Actors](Actors)
-    * [Characters](Characters)
-    * [Navigation system] (Navigation and pathfinding)
 * [Editor Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Editor-Guide)
     * [Tiled](Tiled)
         * [Level and Objects](Level and objects)
