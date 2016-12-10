@@ -10,7 +10,7 @@ Path nodes are added to the graph as a neighbor to another for each triangle tha
 
 By this rule you have to design your nav mesh in a way that all polygons are connected by atleast two vertices with one other polygon for it to be a part of any path.
 
-<div>
+<div style="width: 150px">
 <img src="http://i.imgur.com/0oIWpqU.png" style="float: left; display: block;">
 <div style="float: left; display: block; clear:both;"><i>Example of a complexe part of a navmesh</i></div>
 </div>
