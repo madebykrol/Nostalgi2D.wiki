@@ -14,4 +14,8 @@ By this rule you have to design your nav mesh in a way that all polygons are con
 <img src="http://i.imgur.com/0oIWpqU.png" style="float: left; display: block;">
 <div style="float: left; display: block; clear:both;"><i>Example of a complexe part of a navmesh</i></div>
 </div>
+<div style="border-radius: 25px; background: #73AD21;padding: 20px; width: 400px; height: 300px;">
+<img src="http://i.imgur.com/0oIWpqU.png" style="float: left; display: block;">
+<div style="float: left; display: block; clear:both;"><i>Example of a complexe part of a navmesh</i></div>
+</div>
 see more about path finding [here](Navigation and pathfinding)
