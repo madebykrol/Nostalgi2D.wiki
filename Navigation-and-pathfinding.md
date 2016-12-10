@@ -12,3 +12,7 @@ Regular.
 ```java
 ArrayList<IPathNode> path = world.getNavigationSystem().findPathAsync(getCurrentPossessedCharacter().getPhysicsBody().getWorldCenter(), worldPos2D);
 ```
+
+## Walking along the path.
+There are multiple ways for actors to follow a given path.
+One example can be found in "ExampleTopDownRPGController" 
