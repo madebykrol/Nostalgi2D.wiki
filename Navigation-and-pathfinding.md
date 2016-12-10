@@ -23,12 +23,12 @@ public void tick(float dTime) {
 ```
 ...
 ``` java
-IPathNode nextNode = this.getWorld().getNavigationSystem().getNextWayPoint(path, this.currentPossessedCharacter.getPhysicsBody().getWorldCenter());
+IPathNode nextNode = this.getWorld().getNavigationSystem().getNextWayPoint(path, currentPossessedCharacter.getPhysicsBody().getWorldCenter());
 if(nextNode != null) {
-    this.getCurrentPossessedCharacter().lookAt(nextNode.getPosition());
-    this.getCurrentPossessedCharacter().moveForward(5);
+    currentPossessedCharacter.lookAt(nextNode.getPosition());
+    currentPossessedCharacter.moveForward(5);
 } else {
-    this.getCurrentPossessedCharacter().stop();
+    currentPossessedCharacter.stop();
 }
 ```
 ...
