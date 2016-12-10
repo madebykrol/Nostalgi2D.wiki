@@ -4,7 +4,9 @@ It can be called both in regular and async mode. It is recommended to use the as
 
 E.G - Async
 ```java
-world.getNavigationSystem().findPathAsync(getCurrentPossessedCharacter().getPhysicsBody().getWorldCenter(), worldPos2D, this);
+world.getNavigationSystem().findPathAsync(getCurrentPossessedCharacter().getPhysicsBody().getWorldCenter(), worldPos2D, new IPathFoundCallback {
+ void onPathFound(ArrayList<IPathNode> path) {}
+});
 ```
 Regular.
 ```java
