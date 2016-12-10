@@ -19,7 +19,7 @@ One example can be found in "[ExampleTopDownRPGController](https://github.com/ma
 
 ``` java
 @Override
-    public void tick(float dTime) {
+public void tick(float dTime) {
 ```
 ...
 ``` java
