@@ -9,6 +9,7 @@
 * [Developer Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Developer-Guide)
     * [Getting started](https://github.com/madebykrol/Nostalgi2D/wiki/Getting-Started)
     * [Coding practices](Practices)
+    * [Life cycle management](Life cycle management)
     * [Physics](Physics)
         * [Bounding volumes](Bounding volumes)
         * [Collisions](Collisions)
