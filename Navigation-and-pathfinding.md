@@ -15,4 +15,13 @@ ArrayList<IPathNode> path = world.getNavigationSystem().findPathAsync(getCurrent
 
 ## Walking along the path.
 There are multiple ways for actors to follow a given path.
-One example can be found in "ExampleTopDownRPGController" 
+One example can be found in "[ExampleTopDownRPGController](https://github.com/madebykrol/Nostalgi2D/blob/master/core/src/com/nostalgi/game/Controllers/ExampleTopDownRPGController.java)"
+``` java
+IPathNode nextNode = getWorld().getNavigationSystem().getNextWayPoint(path, currentPossessedCharacter.getPhysicsBody().getWorldCenter());
+if(nextNode != null) {
+    this.getCurrentPossessedCharacter().lookAt(nextNode.getPosition());
+    this.getCurrentPossessedCharacter().moveForward(5);
+} else {
+    this.getCurrentPossessedCharacter().stop();
+}
+```
