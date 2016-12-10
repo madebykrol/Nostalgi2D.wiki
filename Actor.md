@@ -34,5 +34,6 @@ ICharacter playerCharacter = (ICharacter)world.spawnActor(this.world.getGameMode
 ## Ticking
 On each frame every actor in has a chance to update its state. This is done by letting the actor tick.
 An actor must explicit tell the engine that it is allowed to tick. This is so that the engine will not do unnecessary calls each frame.
+Pay attention. Child actors are only allowed to tick if the its ancestors have ticked. This means that in the scene graph, child nodes can only tick if it's direct parent has ticked before it all the way up to the root node.
 
 ## Replication
