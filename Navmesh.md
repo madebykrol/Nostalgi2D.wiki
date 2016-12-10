@@ -4,4 +4,4 @@ The center point of each triangle in the mesh will be represented by a waypoint,
 Each triangle may define which floor it belongs to by adding a Custom property to it in the editor.
 Elevators and stairs typically belongs to atleast two floors. By setting such points to both of the floors that it connects the path finder will be able to find it's way across different floors and layers in your level.
 
-see more about path finding [here](Pathfinding)
+see more about path finding [here](Navigation and pathfinding)
