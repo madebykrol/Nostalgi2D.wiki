@@ -21,6 +21,8 @@
             * Impulse
             * Velocity
             * Apply Force
+    * [Lighting](Lighting)
+    * [Sounds and music](Sounds and music)
     * [Hud](HUD)
         * [Hud Modules](Modules)
 * [Editor Guide](https://github.com/madebykrol/Nostalgi2D/wiki/Editor-Guide)
