@@ -22,4 +22,6 @@ getWorld().getLightingSystem().updateAmbientLight(new Color(0.00f, 0.00f, 0.00f,
 
 **To spawn a light in your world use the following example.**
 ```Java
+// Spawns a point light into the world.
+world.spawnActor<PointLightActor>(...);
 ```
