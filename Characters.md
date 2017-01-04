@@ -2,6 +2,35 @@ Characters are actors within your game that is controlled by a controller, eithe
 ## Movement
 Characters in contrast to basic actors has methods to handle movement, such as jumping, running or walking.
 
+**Example of path finding, and movement along path (excerpt from ExampleRPGControllers tick method)**
+``` Java
+ICharacter currentPossessedCharacter = this.getCurrentPossessedCharacter();
+
+if (currentPossessedCharacter != null) {
+    // If we still have nodes in our path
+    if(path != null && !path.isEmpty()) {
+        // Get next node.
+        IPathNode nextNode = this.getWorld().getNavigationSystem().getNextWayPoint(path,
+                currentPossessedCharacter.getPhysicsBody().getWorldCenter());
+        // If we have a new node.
+        if(nextNode != null) {
+            // Look at (rotate character towards vector)
+            currentPossessedCharacter.lookAt(nextNode.getPosition());
+            // Manage speed relative to stamina.
+            float speed = 5;
+            if(ps.getStamina() < 30) {
+                speed  = 1;
+            }
+            // Move forward, which is in the direction of which we are facing.
+            currentPossessedCharacter.moveForward(speed);
+        } else {
+            // We have finished our path. Stop movement.
+            currentPossessedCharacter.stop();
+        }
+    }
+}
+```
+
 ## Possession
 Another key part that differs characters and actors is that characters can be possessed by a controller.
 This enables the player or an AI to take controll over a characters movement in the world. Normally this translates to input from the player either by touching the display or using a mouse or keyboard.
