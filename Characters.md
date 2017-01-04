@@ -6,3 +6,32 @@ Characters in contrast to basic actors has methods to handle movement, such as j
 Another key part that differs characters and actors is that characters can be possessed by a controller.
 This enables the player or an AI to take controll over a characters movement in the world. Normally this translates to input from the player either by touching the display or using a mouse or keyboard.
 Or in other cases it's a behavior tree from a AIController that sends input to the character moving it around and acting in the world.
+
+``` Java
+@Override
+    public boolean touchDown(int screenX, int screenY, int pointer, int button) {
+        IWorld world = getWorld();
+        Vector2 worldPos2D = world.unproject(new Vector2(screenX, screenY));
+
+        ArrayList<IActor> actors = world.actorsCloseToLocation(worldPos2D, 0f);
+        if(!actors.isEmpty()) {
+            IActor topActor = actors.get(0);
+            if(topActor == this.getCurrentPossessedCharacter()) {
+               // ... Do somthing if we touched our current possessed character.
+            } else {
+                // If we touched another character.
+                if(topActor instanceof ICharacter) {
+                    // Possess the other character to gain controll.
+                    this.possessCharacter((ICharacter) topActor);
+                } else {
+                    // Focus on the character.
+                    focus = topActor;
+                    // Look at it.
+                    this.getCurrentPossessedCharacter().lookAt(topActor.getPhysicsBody().getWorldCenter());
+                }
+            }
+        }
+
+        return false;
+    }
+```
