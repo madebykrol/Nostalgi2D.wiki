@@ -1,0 +1,26 @@
+Nostalgi2D comes bundled with Boxlight2D, and there are a couple of different ways to light up your world.
+1. Ambient light
+2. Point light
+3. Cone light
+4. Directional light
+5. Chain light
+
+## Ambient light
+The ambient light is natural lighting of your world, as given by an infinite distant sun. 
+It can have color and intensity defined by a RGB and Alpha value on a gdx.graphics.Color instance.
+**To set the ambient light use this example**
+``` Java
+getWorld().getLightingSystem().updateAmbientLight(new Color(0.00f, 0.00f, 0.00f, 1f));
+```
+
+## Light actors
+### Point light
+### Cone light
+### Directional light
+### Chain light
+
+## Lighting up your world
+
+**To spawn a light in your world use the following example.**
+
+
