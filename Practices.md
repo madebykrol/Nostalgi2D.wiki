@@ -21,4 +21,5 @@ Following are a list of parts where the engine falls flat on it's own principles
 ### IGameEngine.loadLevel()
 One major designflaw in the current version of Nostalgi2D is the engines "loadLevel" function.
 This function is essential for level travelling and basically your whole game. The problem with this function is that it is part of the IGameEngine interface, and there is currently no where to inject a dependency to this interface without creating a circular reference dependency chain which in itself is a bad design.
-This is why NostalgiBaseEngine has a static reference of it's own, last instanciated, instance. _(Pay attention, this is not a singleton, as NostalgiBaseEngine has a public constructor) _
+This is why NostalgiBaseEngine has a static reference of it's own, last instanciated, instance. 
+_(Pay attention, this is not a singleton, as NostalgiBaseEngine has a public constructor) _
