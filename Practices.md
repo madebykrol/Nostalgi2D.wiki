@@ -1,3 +1,4 @@
+## Inversion of control and Dependency Injection
 Nostalgi2D is designed with IOC (Inversion of control) as its core fundamental pattern.
 This allow for the engine to be easily extended and make it easier to write unit tests.
 
@@ -8,4 +9,11 @@ When writing games using Nostalgi2D it is highly recomended that you do not brea
 
 If you are not familiar with the pattern and the concept at first this will be quite an obsticle cause you have think about how you are designing your code. 
 
+## Avoiding global state.
 
+## Corner cases and exceptions
+With strict design comes uggly stupid exceptions. One of the biggest problems with exceptions to a strictly designed framework is that they tend to enable what is called "The broken window effect." - Where one developer sees one of these bad design choices and drops the ball and totally neglects the other 99.9% of the practices used and starts following this bad example and 2 - 3 feature edits and version merges down the line the whole code base is messy and ridden with the plague of bad design... This is the dredded BROKEN WINDOW EFFECT.
+
+### IGameEngine.loadLevel()
+One major designflaw in the current version of Nostalgi2D is the engines "loadLevel" function.
+This function is essential for level travelling and basically your whole game. The problem with this function is that it is part of the IGameEngine interface, and there is currently no where to inject a dependency to this interface without creating a circular reference dependency chain. This is why 
