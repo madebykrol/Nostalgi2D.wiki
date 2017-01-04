@@ -1,9 +1,9 @@
 Nostalgi2D comes bundled with Boxlight2D, and there are a couple of different ways to light up your world.
-1. Ambient light
-2. Point light
-3. Cone light
-4. Directional light
-5. Chain light
+1.Ambient light
+2.Point light
+3.Cone light
+4.Directional light
+5.Chain light
 
 ## Ambient light
 The ambient light is natural lighting of your world, as given by an infinite distant sun. 
