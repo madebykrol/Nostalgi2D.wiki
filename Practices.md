@@ -12,7 +12,7 @@ If you are not familiar with the pattern and the concept at first this will be q
 ## Avoiding global state.
 
 ## Corner cases and exceptions
-With strict design comes uggly stupid exceptions. One of the biggest problems with exceptions to a strictly designed framework is that they tend to enable what is called "The broken window effect". Defined in a programming context as - Where one developer sees one of these bad design choices then drops the ball and totally neglects the other 99.9% of the practices used. THe new developer starts to following this bad example because it's convenient and two or three feature edits and version merges down the line the whole code base is messy and ridden with the plague of bad design... This is the dredded _**BROKEN WINDOW EFFECT**_.
+With strict design comes uggly stupid exceptions. One of the biggest problems with exceptions to a strictly designed framework is that they tend to enable what is called "The broken windows theory". Defined in a programming context as - Where one developer sees one of these bad design choices then drops the ball and totally neglects the other 99.9% of the practices used. THe new developer starts to following this bad example because it's convenient and two or three feature edits and version merges down the line the whole code base is messy and ridden with the plague of bad design... This is the dredded _**BROKEN WINDOWS THEORY**_.
 
 That said. Nostalgi2D is in no way a go to example of how you should design your code. But every part of the engine is developed with these things in mind and effort is always put into refactoring and redesigning parts that do not meet up our own standards.
 
