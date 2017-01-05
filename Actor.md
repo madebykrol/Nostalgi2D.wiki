@@ -25,6 +25,8 @@ so each actor can be rendered on a different layer. Nostalgi2D supports 4 differ
 <ul>
   <li>Point light</li>
   <li>Directional light</li>
+  <li>Cone light</li>
+  <li>Chain</li>
 </ul>
 </ul>
 
