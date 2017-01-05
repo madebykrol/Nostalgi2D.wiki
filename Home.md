@@ -1,4 +1,6 @@
-# NOSTALIG2D
+Welcome to the wiki for Nostalgi2D!
+This wiki is currently in development and some parts will be incomplete. 
+If you find that a part of the wiki that you need to read is missing, check back in within a couple of days and it might be added. If it's urgent, please contact me via Email.
 ***
 Nostalgi2D is a crossplatform 2D game engine built ontop of the LibGDX framework.
 By using LibGDX as the base framework, you can write your game once and deploy it to Android, iOS, PC, Mac and Linux aswell as HTML5 in some simpler cases.
