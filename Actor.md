@@ -21,6 +21,11 @@ so each actor can be rendered on a different layer. Nostalgi2D supports 4 differ
 <strong>SoundActor</strong>
 <p>A spatial sound source</p>
 </li>
+<li>Light actors</li>
+<ul>
+  <li>Point light</li>
+  <li>Directional light</li>
+</ul>
 </ul>
 
 ## Create an actor
