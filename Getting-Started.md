@@ -13,3 +13,7 @@ Locate your folder and import it. If you are using android studio it will automa
 ## Setting up assets for cross platform builds
 What you have to do to build and run a desktop project is linking your resources by setting the working directory to android/assets by editing the run configuration for the DesktopLauncher.
 ![](https://i.imgur.com/kl1ES4A.png)
+
+***
+
+Once these steps are done you can now run the example game by running the desktop launcher. Next step is to download and install Tiled and start designing and developing your game using Nostalgi2D
