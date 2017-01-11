@@ -30,3 +30,4 @@ myGameInstance.load(slot, callback);
 When calling the load method the onLoad(String data) method is called on your GameInstance implementation.
 This gives you the responsibility to deserialize the data and 
 ## Life cycle management
+It is important to have a strategy for handling the life cycle of the game. From start to end through pause resume and stop.
