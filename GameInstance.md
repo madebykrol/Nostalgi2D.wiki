@@ -20,9 +20,13 @@ myGameInstance.getSaveSlots();
 ``` Java
 myGameInstance.save(slot, callback);
 ```
+When calling the save method the onSave() method is called on your GameInstance implementation. This method returns a string which is your serialized instance object. This gives you the responsibility of serializing the data that needs to be stored.
+
 ### Load
 And after picking one, load it into memory.
 ``` Java
 myGameInstance.load(slot, callback);
 ```
+When calling the load method the onLoad(String data) method is called on your GameInstance implementation.
+This gives you the responsibility to deserialize the data and 
 ## Life cycle management
