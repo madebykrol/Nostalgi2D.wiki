@@ -9,6 +9,12 @@ When writing games using Nostalgi2D it is highly recomended that you do not brea
 
 If you are not familiar with the pattern and the concept at first this will be quite an obsticle cause you have think about how you are designing your code. 
 
+## Try not to alter Nostalgi2D's core code 
+Unless you plan to contribute to the project or create your own flavor of the engine.
+If you alter the core code for the engine we cannot offer you support on your issues and it will be a pain in the ass to merge your code with updates to the engine in the future if you wish to use them.
+
+The engine is written in a way that you can substitute pretty much every part of the engine with your own implementations instead. So, create your own implemenation and set the engines dependencies to that instead.
+
 ## Avoiding global state.
 
 ## Corner cases and exceptions
