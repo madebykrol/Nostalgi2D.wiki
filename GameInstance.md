@@ -8,7 +8,10 @@ The BaseGameInstance abstract class has a dependency to a instance of IGameInsta
 
 You are able to make these implementations straight into IGameInstance, but this not recommended, it is better to separate these concerns and responsibilities.
 
+***
+
 Loading and saving are done asynchronously so the main thread is not halted while calling these functions.
+
 You can get all the available and used slots by calling
 ``` Java
 myGameInstance.getSaveSlots();
