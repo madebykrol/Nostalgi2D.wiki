@@ -31,3 +31,11 @@ When calling the load method the onLoad(String data) method is called on your Ga
 This gives you the responsibility to deserialize the data and 
 ## Life cycle management
 It is important to have a strategy for handling the life cycle of the game. From start to end through pause resume and stop.
+Your game instance is able to react to these events by overriding any of the following methods
+<ul>
+<li>onStart</li>
+<li>onPause</li>
+<li>onStop</li>
+<li>onResume</li>
+<li>onEnd</li>
+</ul>
