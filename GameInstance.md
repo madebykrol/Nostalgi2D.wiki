@@ -4,7 +4,7 @@ It handles the lifecycle of your game aswell as persisting the state of your gam
 You are able to save and load pretty much any kind of game related data that can be serialized to a string.
 
 ## Persisting game state
-The BaseGameInstance abstract class has a dependency to a instance of IGameInstanceStore, This is because the BaseGameInstance does not have responsibility for handling different file and storage systems. Different games have different needs. So, if you develope a game to run on both android, desktop and iOS you have to use implementations of IGameInstanceStore for these systems, or maybe you want to use a remote store and save and read from a webservice.
+The BaseGameInstance abstract class has a dependency to a instance of IGameInstanceStore, This is because the BaseGameInstance does not have responsibility for handling different file and storage systems. Different games have different needs. So, if you are developing a game to run on both android, desktop and iOS you have to use implementations of IGameInstanceStore for these systems, or maybe you want to use a remote store and save and read from a webservice.
 
 You are able to make these implementations straight into IGameInstance, but this not recommended, it is better to separate these concerns and responsibilities.
 
