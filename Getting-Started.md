@@ -8,5 +8,8 @@ Download the [zip](https://github.com/madebykrol/Nostalgi2D/archive/master.zip) 
 Open up your favorite Java / Android IDE, android studio is recommended.
 Create a new Project by importing the project from the folder where you unpacked the Nostalgi2D source
 ![](https://i.imgur.com/ko5rfAI.png)
+Locate your folder and import it. If you are using android studio it will automatically create a new project and download all dependencies using gradle.
 
-## 
+## Setting up assets for cross platform builds
+What you have to do to build and run a desktop project is linking your resources by setting the working directory to android/assets by editing the run configuration for the DesktopLauncher.
+![](https://i.imgur.com/kl1ES4A.png)
