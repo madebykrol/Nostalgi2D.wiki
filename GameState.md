@@ -1,0 +1,1 @@
+The Game state is the current state of your gameplay. 
